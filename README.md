@@ -51,9 +51,9 @@ A multilingual text moderation service that combines a transformer with a calibr
 A dispatch prototype that turns a caller’s description into a structured incident ticket. The dashboard shows the transcript, location and responder status together.
 
 **[Cal AI](https://github.com/mr-anvesh/Cal-ai)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cal-ai-label-dark.svg"><img src="assets/cal-ai-label-light.svg" width="200" height="18" align="absmiddle" alt="Next.js · PyTorch · PostgreSQL"></picture><br>
-A local model identifies food in a meal photo. The app estimates calories and macros and adds the meal to your daily log. [Try it ↗](https://cal-ai-three-chi.vercel.app)
+A local model identifies food in a meal photo. The app estimates calories and macros and adds the meal to your daily log.
 
-**[Auction Platform](https://anvesh.dev/projects/booking)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ias-booking-label-dark.svg"><img src="assets/ias-booking-label-light.svg" width="125" height="18" align="absmiddle" alt="Next.js · Supabase"></picture><br>
+**[Auction Platform](https://anvesh.dev/projects/booking)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/auction-platform-label-dark.svg"><img src="assets/auction-platform-label-light.svg" width="125" height="18" align="absmiddle" alt="Next.js · Supabase"></picture><br>
 Two teams want the same stall at Global Village. The database confirms one booking, and everyone sees the updated availability in real time.
 
 **[Chess Analysis](https://github.com/mr-anvesh/chess-analysis)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chess-analysis-label-dark.svg"><img src="assets/chess-analysis-label-light.svg" width="210" height="18" align="absmiddle" alt="TypeScript · Stockfish · chess.js"></picture><br>
