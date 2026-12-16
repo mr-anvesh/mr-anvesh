@@ -63,7 +63,7 @@ Paste a PGN or import a game from Chess.com or Lichess. Step through the moves t
 A Rust vector database project for storing embeddings and finding the closest matches.
 
 **[Forge](https://github.com/mr-anvesh/forge)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/forge-label-dark.svg"><img src="assets/forge-label-light.svg" width="150" height="18" align="absmiddle" alt="Go · Rust · PostgreSQL"></picture><br>
-A distributed CI/CD project for running GitHub Actions on idle Apple Silicon machines. A Go server tracks job demand and a Rust agent manages disposable Ubuntu VMs.
+A community-powered distributed CI/CD infrastructure powered by idle computing nodes built in Rust and Go.
 
 <br>
 
