@@ -62,8 +62,8 @@ Paste a PGN or import a game from Chess.com or Lichess. Step through the moves t
 **[FerricDB](https://github.com/mr-anvesh/ferricDB)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferricdb-label-dark.svg"><img src="assets/ferricdb-label-light.svg" width="168" height="18" align="absmiddle" alt="Rust · Under development"></picture><br>
 A Rust vector database project for storing embeddings and finding the closest matches.
 
-**Distributed CI/CD Platform** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/distributed-ci-label-dark.svg"><img src="assets/distributed-ci-label-light.svg" width="125" height="18" align="absmiddle" alt="Under development"></picture><br>
-A distributed compute platform for scheduling build, test, and deployment jobs across a pool of workers.
+**[Forge](https://github.com/mr-anvesh/forge)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/forge-label-dark.svg"><img src="assets/forge-label-light.svg" width="150" height="18" align="absmiddle" alt="Go · Rust · PostgreSQL"></picture><br>
+A distributed CI/CD project for running GitHub Actions on idle Apple Silicon machines. A Go server tracks job demand and a Rust agent manages disposable Ubuntu VMs.
 
 <br>
 
