@@ -38,6 +38,9 @@ Hi, I’m Anvesh! I’m a 3rd-year computer science student, a former [Mappls](h
   <img src="assets/work-light.svg" width="100%" alt="Work · Selected projects">
 </picture>
 
+**[FerricDB](https://github.com/mr-anvesh/ferricDB)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferricdb-label-dark.svg"><img src="assets/ferricdb-label-light.svg" width="168" height="18" align="absmiddle" alt="Rust · Under development"></picture><br>
+A Rust vector database project for storing embeddings and finding the closest matches.
+
 **[Forge](https://github.com/mr-anvesh/forge)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/forge-label-dark.svg"><img src="assets/forge-label-light.svg" width="150" height="18" align="absmiddle" alt="Go · Rust · PostgreSQL"></picture><br>
 A community-powered distributed CI/CD infrastructure powered by idle computing nodes built in Rust and Go.
 
@@ -61,9 +64,6 @@ A stall allocation platform for Global Village that shows live availability and 
 
 **[Chess Analysis](https://github.com/mr-anvesh/chess-analysis)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chess-analysis-label-dark.svg"><img src="assets/chess-analysis-label-light.svg" width="210" height="18" align="absmiddle" alt="TypeScript · Stockfish · chess.js"></picture><br>
 Paste a PGN or import a game from Chess.com or Lichess. Step through the moves to see where the evaluation swung and what Stockfish would have played. [Try it ↗](https://aichess.anvesh.dev)
-
-**[FerricDB](https://github.com/mr-anvesh/ferricDB)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferricdb-label-dark.svg"><img src="assets/ferricdb-label-light.svg" width="168" height="18" align="absmiddle" alt="Rust · Under development"></picture><br>
-A Rust vector database project for storing embeddings and finding the closest matches.
 
 <br>
 
