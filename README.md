@@ -38,7 +38,8 @@ Hi, I’m Anvesh! I’m a 3rd-year computer science student, a former [Mappls](h
   <img src="assets/work-light.svg" width="100%" alt="Work · Selected projects">
 </picture>
 
-### AI/ML
+<a name="aiml"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-ai-ml-dark.svg"><img src="assets/work-ai-ml-light.svg" width="64" height="25" alt="AI/ML"></picture></h3>
 
 **[Catchy](https://github.com/mr-anvesh/Catchy)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/catchy-label-dark.svg"><img src="assets/catchy-label-light.svg" width="195" height="18" align="absmiddle" alt="TypeScript · Kafka · pgvector"></picture><br>
 An AI code review agent for GitHub pull requests. It uses patterns from the repository to suggest changes in inline comments and flags merge conflicts in the review summary.
@@ -56,7 +57,8 @@ A local model identifies food in a meal photo. The app estimates calories and ma
 An npm package that turns selected Express routes into MCP tools. The generated server can proxy requests to a running app or load the app directly.
 
 
-### Rust/Go
+<a name="rustgo"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-rust-go-dark.svg"><img src="assets/work-rust-go-light.svg" width="92" height="25" alt="Rust/Go"></picture></h3>
 
 **[FerricDB](https://github.com/mr-anvesh/ferricDB)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferricdb-label-dark.svg"><img src="assets/ferricdb-label-light.svg" width="168" height="18" align="absmiddle" alt="Rust · Under development"></picture><br>
 A Rust vector database project for storing embeddings and finding the closest matches.
@@ -65,7 +67,8 @@ A Rust vector database project for storing embeddings and finding the closest ma
 A community-powered distributed CI/CD infrastructure powered by idle computing nodes built in Rust and Go.
 
 
-### Fullstack Development
+<a name="fullstack-development"></a>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-fullstack-development-dark.svg"><img src="assets/work-fullstack-development-light.svg" width="236" height="25" alt="Fullstack Development"></picture></h3>
 
 **[Airbnb Clone](https://github.com/mr-anvesh/airbnb_clone)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/airbnb-clone-label-dark.svg"><img src="assets/airbnb-clone-label-light.svg" width="170" height="18" align="absmiddle" alt="FastAPI · Redis · RabbitMQ"></picture><br>
 A rental marketplace with booking, reviews, and host–guest messaging. Redis caches listing reads and handles rate limits. A RabbitMQ worker creates in-app booking notifications.
