@@ -38,17 +38,10 @@ Hi, I’m Anvesh! I’m a 3rd-year computer science student, a former [Mappls](h
   <img src="assets/work-light.svg" width="100%" alt="Work · Selected projects">
 </picture>
 
-**[FerricDB](https://github.com/mr-anvesh/ferricDB)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferricdb-label-dark.svg"><img src="assets/ferricdb-label-light.svg" width="168" height="18" align="absmiddle" alt="Rust · Under development"></picture><br>
-A Rust vector database project for storing embeddings and finding the closest matches.
+### AI/ML
 
-**[Forge](https://github.com/mr-anvesh/forge)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/forge-label-dark.svg"><img src="assets/forge-label-light.svg" width="150" height="18" align="absmiddle" alt="Go · Rust · PostgreSQL"></picture><br>
-A community-powered distributed CI/CD infrastructure powered by idle computing nodes built in Rust and Go.
-
-**[Express MCP Server](https://github.com/mr-anvesh/express-mcp)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/express-mcp-label-dark.svg"><img src="assets/express-mcp-label-light.svg" width="160" height="18" align="absmiddle" alt="Node.js · Express · MCP"></picture><br>
-An npm package that turns selected Express routes into MCP tools. The generated server can proxy requests to a running app or load the app directly.
-
-**[Airbnb Clone](https://github.com/mr-anvesh/airbnb_clone)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/airbnb-clone-label-dark.svg"><img src="assets/airbnb-clone-label-light.svg" width="170" height="18" align="absmiddle" alt="FastAPI · Redis · RabbitMQ"></picture><br>
-A rental marketplace with booking, reviews, and host–guest messaging. Redis caches listing reads and handles rate limits. A RabbitMQ worker creates in-app booking notifications.
+**[Catchy](https://github.com/mr-anvesh/Catchy)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/catchy-label-dark.svg"><img src="assets/catchy-label-light.svg" width="195" height="18" align="absmiddle" alt="TypeScript · Kafka · pgvector"></picture><br>
+An AI code review agent for GitHub pull requests. It uses patterns from the repository to suggest changes in inline comments and flags merge conflicts in the review summary.
 
 **[Multilingual Profanity Filter](https://github.com/mr-anvesh/aiml-capstone-project)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profanity-filter-label-dark.svg"><img src="assets/profanity-filter-label-light.svg" width="110" height="18" align="absmiddle" alt="Python · FastAPI"></picture><br>
 A multilingual text moderation service that combines a transformer with a calibration model. It includes an API for batch classification and a dashboard for testing the model.
@@ -59,8 +52,23 @@ A dispatch prototype that turns a caller’s description into a structured incid
 **[Cal AI](https://github.com/mr-anvesh/Cal-ai)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cal-ai-label-dark.svg"><img src="assets/cal-ai-label-light.svg" width="200" height="18" align="absmiddle" alt="Next.js · PyTorch · PostgreSQL"></picture><br>
 A local model identifies food in a meal photo. The app estimates calories and macros and adds the meal to your daily log.
 
-**[Auction Platform](https://anvesh.dev/projects/booking)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/auction-platform-label-dark.svg"><img src="assets/auction-platform-label-light.svg" width="125" height="18" align="absmiddle" alt="Next.js · Supabase"></picture><br>
-A stall allocation platform for Global Village that shows live availability and prevents double bookings. Organizers can manage reservations and open or pause sales from one dashboard.
+**[Express MCP Server](https://github.com/mr-anvesh/express-mcp)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/express-mcp-label-dark.svg"><img src="assets/express-mcp-label-light.svg" width="160" height="18" align="absmiddle" alt="Node.js · Express · MCP"></picture><br>
+An npm package that turns selected Express routes into MCP tools. The generated server can proxy requests to a running app or load the app directly.
+
+
+### Rust/Go
+
+**[FerricDB](https://github.com/mr-anvesh/ferricDB)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ferricdb-label-dark.svg"><img src="assets/ferricdb-label-light.svg" width="168" height="18" align="absmiddle" alt="Rust · Under development"></picture><br>
+A Rust vector database project for storing embeddings and finding the closest matches.
+
+**[Forge](https://github.com/mr-anvesh/forge)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/forge-label-dark.svg"><img src="assets/forge-label-light.svg" width="150" height="18" align="absmiddle" alt="Go · Rust · PostgreSQL"></picture><br>
+A community-powered distributed CI/CD infrastructure powered by idle computing nodes built in Rust and Go.
+
+
+### Fullstack Development
+
+**[Airbnb Clone](https://github.com/mr-anvesh/airbnb_clone)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/airbnb-clone-label-dark.svg"><img src="assets/airbnb-clone-label-light.svg" width="170" height="18" align="absmiddle" alt="FastAPI · Redis · RabbitMQ"></picture><br>
+A rental marketplace with booking, reviews, and host–guest messaging. Redis caches listing reads and handles rate limits. A RabbitMQ worker creates in-app booking notifications.
 
 **[Chess Analysis](https://github.com/mr-anvesh/chess-analysis)** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chess-analysis-label-dark.svg"><img src="assets/chess-analysis-label-light.svg" width="210" height="18" align="absmiddle" alt="TypeScript · Stockfish · chess.js"></picture><br>
 Paste a PGN or import a game from Chess.com or Lichess. Step through the moves to see where the evaluation swung and what Stockfish would have played. [Try it ↗](https://aichess.anvesh.dev)
